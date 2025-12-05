@@ -1,0 +1,146 @@
+﻿@{
+    ViewData["Title"] = "Página Inicial - Minha Cafeteria";
+}
+
+<div class="container mt-4">
+
+    <section class="mb-5">
+        <div id="meuCarrossel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+
+            <div class="carousel-inner rounded shadow">
+
+                <div class="carousel-item active" data-bs-interval="4000">
+                    <img src="~/img/cafe1.jpg" class="d-block w-100" alt="Prato do Dia">
+                    <div class="carousel-caption d-none d-md-block text-white bg-dark bg-opacity-50 p-2 rounded">
+                        <h5>A Delícia da Semana</h5>
+                        <p>Experimente nosso Special Coffee com 10% de desconto!</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item" data-bs-interval="4000">
+                    <img src="~/img/cafeteria1.jpg" class="d-block w-100" alt="Ambiente Aconchegante">
+                    <div class="carousel-caption d-none d-md-block text-white bg-dark bg-opacity-50 p-2 rounded">
+                        <h5>Nosso Ambiente</h5>
+                        <p>Perfeito para Encontros e Chá da Tarde.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item" data-bs-interval="4000">
+                    <img src="~/img/sobremesa1.jpg" class="d-block w-100" alt="Sobremesas">
+                    <div class="carousel-caption d-none d-md-block text-white bg-dark bg-opacity-50 p-2 rounded">
+                        <h5>As Melhores Sobremesas</h5>
+                        <p>Feitas na hora com Ingredientes Importados.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#meuCarrossel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#meuCarrossel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Próximo</span>
+            </button>
+        </div>
+    </section>
+
+    <section class="mb-5">
+        <h2 class="text-center mb-4 display-4 text-primary">Nosso Cardápio</h2>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="~/img/comida1.jpg" class="card-img-top" alt="Torta Tiramisu">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Torta Tiramisu</h5>
+                        <p class="card-text">Clássico francês. Pequeno biscoito de merengue de amêndoas com textura crocante por fora e macia por dentro.</p>
+                        <p class="h4 text-danger">R$ 45,00</p>
+                        <a href="#" class="btn btn-outline-primary">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="~/img/cafe3.jpg" class="card-img-top" alt="Café Filtrado">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Café Filtrado (Método Especial)</h5>
+                        <p class="card-text">Café coado individualmente (por métodos como Hario V60 ou Chemex) utilizando grãos raros e premiados.</p>
+                        <p class="h4 text-danger">R$ 35,00</p>
+                        <a href="#" class="btn btn-outline-primary">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 shadow-sm border-0">
+                    <img src="~/img/comida2.jpg" class="card-img-top" alt="Sanduíche de Salmão Defumado">
+                    <div class="card-body">
+                        <h5 class="card-title text-success">Sanduíche de Salmão Defumado</h5>
+                        <p class="card-text">Sanduíche aberto em pão artesanal, com fatias finas de salmão defumado de qualidade premium.</p>
+                        <p class="h4 text-danger">R$ 70,00</p>
+                        <a href="#" class="btn btn-outline-primary">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-5">
+            <a href="/Menu/Completo" class="btn btn-lg btn-success shadow-lg">Ver Cardápio Completo</a>
+        </div>
+    </section>
+
+    <hr class="my-5">
+
+    <section class="mb-5 p-4 bg-light rounded shadow-lg">
+        <h2 class="text-center mb-4 text-secondary">Fale Conosco e Horários</h2>
+
+        <div class="row">
+            <div class="col-md-6 mb-3 mb-md-0">
+                <div class="p-3 border border-info rounded h-100">
+                    <h4 class="text-info">Horário de Funcionamento</h4>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item bg-light"><i class="bi bi-clock-fill me-2"></i>Segunda a Sexta: 07:00 às 22:00</li>
+                        <li class="list-group-item bg-light"><i class="bi bi-clock-fill me-2"></i>Sábados e Feriados: 08:00 às 18:00</li>
+                        <li class="list-group-item bg-light"><i class="bi bi-x-circle-fill me-2"></i>Domingos: 07:00 às 13:00</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="p-3 border border-info rounded h-100">
+                    <h4 class="text-info">Detalhes de Contato</h4>
+                    <p>
+                        <i class="bi bi-telephone-fill me-2"></i>Telefone: (11) 95171-8922
+                    </p>
+                    <p>
+                        <i class="bi bi-geo-alt-fill me-2"></i>Endereço: Rua do Coronel Azevedo Silva, 1624 - Centro, SP
+                    </p>
+                    <p>
+                        <i class="bi bi-envelope-fill me-2"></i>E-mail: cfboutique@hotmail.com
+                    </p>
+                    <a href="#" class="btn btn-outline-info">Faça sua Reserva Online</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+</div>
+
+<style>
+    /* Garante que todas as imagens de card e carrossel tenham altura consistente */
+    .carousel-item img, .card-img-top {
+        object-fit: cover;
+        height: 400px; /* Ajuste para o tamanho desejado do carrossel */
+    }
+    .card-img-top {
+        height: 300px; /* Altura menor para as imagens do cardápio */
+    }
+</style>
